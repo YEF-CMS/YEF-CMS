@@ -1,5 +1,5 @@
 # Только для локальной разработки. Прод живёт на обычном виртуальном хостинге без Docker.
-FROM php:8.4-apache
+FROM php:8.6-apache
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git unzip libicu-dev libzip-dev \
